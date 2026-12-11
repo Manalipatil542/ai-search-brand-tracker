@@ -1,0 +1,39 @@
+name: daily-pipeline
+
+on:
+  schedule:
+    - cron: "0 13 * * *"   # every day at 13:00 UTC (8 AM Eastern)
+  workflow_dispatch:        # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write           # lets the workflow commit the new data
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Collect answers
+        run: python collector/collect.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      # Later steps get added here: extract mentions (Step 4), dbt build (Step 5),
+      # export marts and weekly report (Step 6).
+
+      - name: Commit data
+        if: always()        # save whatever was collected, even if a later step failed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "data: daily run $(date -u +%F)" || echo "nothing to commit"
+          git push
