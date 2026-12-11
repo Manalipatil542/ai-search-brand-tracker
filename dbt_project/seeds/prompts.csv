@@ -7,3 +7,55 @@ p005,Best tax software if I have rental property income,situational,false,v1
 p006,Is it safe to file my taxes with an online service?,trust,false,v1
 p007,Free tax filing options for students,pricing,false,v1
 p008,Is TurboTax worth the price?,comparison,true,v1
+p009,What tax software do most people use to file their own taxes?,comparison,false,v1
+p010,Which online tax filing service is the most accurate?,comparison,false,v1
+p011,What is the best tax software for someone with a simple W-2 return?,comparison,false,v1
+p012,Compare the top online tax filing services,comparison,false,v1
+p013,Which tax software has the best customer support?,comparison,false,v1
+p014,What is the easiest way to file taxes on my phone?,comparison,false,v1
+p015,Which tax software is best for families with kids?,comparison,false,v1
+p016,What is the best tax software for small business owners?,comparison,false,v1
+p017,Should I use tax software or hire an accountant?,comparison,false,v1
+p018,What tax software do accountants recommend for individuals?,comparison,false,v1
+p019,Can I file my federal and state taxes for free online?,pricing,false,v1
+p020,How much does online tax software usually cost?,pricing,false,v1
+p021,Which tax software has no hidden fees?,pricing,false,v1
+p022,Is free tax software really free?,pricing,false,v1
+p023,What is the cheapest tax software for self-employed people?,pricing,false,v1
+p024,Do I qualify for free tax filing?,pricing,false,v1
+p025,Is it worth paying for premium tax software?,pricing,false,v1
+p026,How do I file taxes as an Uber or DoorDash driver?,situational,false,v1
+p027,Best way to file taxes with a 1099 and a W-2,situational,false,v1
+p028,What tax software works best for Etsy sellers?,situational,false,v1
+p029,How should a college student file taxes?,situational,false,v1
+p030,Best tax software for retirees with Social Security income,situational,false,v1
+p031,What tax software handles stock sales and investments well?,situational,false,v1
+p032,Which tax software is best for crypto traders?,situational,false,v1
+p033,How do I file taxes if I moved to a new state this year?,situational,false,v1
+p034,Best tax software for someone who bought a house this year,situational,false,v1
+p035,How do I file taxes as a new immigrant or visa holder in the US?,situational,false,v1
+p036,What is the best tax software for landlords?,situational,false,v1
+p037,How do I file taxes for a side hustle?,situational,false,v1
+p038,Best tax software for married couples filing jointly,situational,false,v1
+p039,How do I file taxes as a content creator or influencer?,situational,false,v1
+p040,What is the best tax software for a single-member LLC?,situational,false,v1
+p041,How do I file a tax return online step by step?,how_to,false,v1
+p042,How do I file a tax extension online?,how_to,false,v1
+p043,How do I amend a tax return I already filed?,how_to,false,v1
+p044,How do I get the biggest tax refund?,how_to,false,v1
+p045,What documents do I need to file my taxes?,how_to,false,v1
+p046,How do I deduct home office expenses?,how_to,false,v1
+p047,How do I pay quarterly estimated taxes?,how_to,false,v1
+p048,How do I import my W-2 into tax software?,how_to,false,v1
+p049,How long does it take to get a tax refund after filing online?,how_to,false,v1
+p050,Is it safe to link my bank account to tax software?,trust,false,v1
+p051,Which tax software offers audit protection?,trust,false,v1
+p052,Can tax software make mistakes on my return?,trust,false,v1
+p053,Which online tax services guarantee the maximum refund?,trust,false,v1
+p054,How do online tax services protect my personal data?,trust,false,v1
+p055,Is H&R Block better than TurboTax?,comparison,true,v1
+p056,Is FreeTaxUSA legit?,trust,true,v1
+p057,TurboTax vs FreeTaxUSA for a freelancer,comparison,true,v1
+p058,Is TaxAct cheaper than TurboTax?,pricing,true,v1
+p059,Is Cash App Taxes really free?,pricing,true,v1
+p060,Does TurboTax have hidden fees?,pricing,true,v1
