@@ -1,0 +1,9 @@
+prompt_id,prompt_text,intent,branded,prompt_set_version
+p001,What is the best tax software for freelancers?,situational,false,v1
+p002,Cheapest way to file taxes online this year,pricing,false,v1
+p003,Which tax software is easiest for a first-time filer?,comparison,false,v1
+p004,How do I report crypto gains on my tax return?,how_to,false,v1
+p005,Best tax software if I have rental property income,situational,false,v1
+p006,Is it safe to file my taxes with an online service?,trust,false,v1
+p007,Free tax filing options for students,pricing,false,v1
+p008,Is TurboTax worth the price?,comparison,true,v1

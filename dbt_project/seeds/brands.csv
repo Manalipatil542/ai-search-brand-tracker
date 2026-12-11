@@ -1,0 +1,7 @@
+brand_id,brand_name,aliases,is_client
+turbotax,TurboTax,TurboTax|Turbo Tax|Intuit TurboTax,true
+hrblock,H&R Block,H&R Block|HR Block|H and R Block,false
+taxact,TaxAct,TaxAct|Tax Act,false
+freetaxusa,FreeTaxUSA,FreeTaxUSA|Free Tax USA,false
+cashapp_taxes,Cash App Taxes,Cash App Taxes,false
+taxslayer,TaxSlayer,TaxSlayer|Tax Slayer,false
